@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>4M Motors - Contato</title>
+    <style>
+        :root {
+            --cor-principal: #cc0000;
+            --cor-fundo: #121212;
+            --cor-texto: #ffffff;
+            --cor-secundaria: #333333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+
+        header {
+            background-color: var(--cor-principal);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: var(--cor-fundo);
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .menu-button {
+            background-color: var(--cor-principal);
+            border: none;
+            color: var(--cor-texto);
+            padding: 10px 20px;
+            margin: 0 8px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .menu-button:hover {
+            background-color: #a80000;
+            transform: scale(1.05);
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--cor-principal);
+            padding-bottom: 5px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        label {
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        input,
+        textarea {
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #444;
+            border-radius: 5px;
+            background-color: var(--cor-secundaria);
+            color: var(--cor-texto);
+        }
+
+        button {
+            background-color: var(--cor-principal);
+            color: var(--cor-texto);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #a80000;
+        }
+
+        footer {
+            background-color: var(--cor-principal);
+            color: var(--cor-texto);
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        a {
+            color: var(--cor-texto);
+        }
+
+        a.menu-button {
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>4M Motors</h1>
+        <p>Entre em contato conosco</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="menu-button">Início</a>
+        <a href="carros.html" class="menu-button">Carros</a>
+        <a href="agencias.html" class="menu-button">Agências</a>
+        <a href="fabricantes.html" class="menu-button">Fabricantes</a>
+        <a href="contato.html" class="menu-button">Contato</a>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">Fale Conosco</h2>
+
+    <form action="https://formspree.io/f/mpwdeela" method="POST">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+    </form>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 4M Motors. Todos os direitos reservados.</p>
+        <div style="margin-top: 15px; text-align: center;">
+            <img src="https://i.postimg.cc/3wN0fhkb/logo.png" 
+                 alt="Logo 4M Motors" 
+                 style="max-width: 150px; height: auto;">
+        </div>
+    </footer>

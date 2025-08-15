@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>4M Motors - Sua nova conquista sobre rodas</title>
+    <style>
+        :root {
+            --cor-principal: #cc0000;
+            --cor-fundo: #121212;
+            --cor-texto: #ffffff;
+            --cor-secundaria: #333333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+
+        header {
+            background-color: var(--cor-principal);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: var(--cor-fundo);
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .menu-button {
+            background-color: var(--cor-principal);
+            border: none;
+            color: var(--cor-texto);
+            padding: 10px 20px;
+            margin: 0 8px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s,
+                        transform 0.2s;
+        }
+
+        .menu-button:hover {
+            background-color: #a80000;
+            transform: scale(1.05);
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--cor-principal);
+            padding-bottom: 5px;
+        }
+
+        .car-list,
+        .agencia-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .car-item,
+        .agencia-item {
+            width: 300px;
+            background-color: var(--cor-secundaria);
+            border: 1px solid #444;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .car-item img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .fabricantes-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,
+                                        minmax(150px, 1fr));
+            /* Ajuste o minmax conforme necessário */
+            gap: 20px;
+            align-items: center;
+        }
+
+        .fabricante-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            border: 1px solid #444;
+            border-radius: 5px;
+            background-color: var(--cor-secundaria);
+            text-align: center;
+        }
+
+        .fabricante-item img {
+            max-width: 120px;
+            /* Ajuste o tamanho da logo */
+            max-height: 60px;
+            /* Ajuste o tamanho da logo */
+            margin-bottom: 10px;
+        }
+
+        .fabricante-item span {
+            font-size: 14px;
+            color: var(--cor-texto);
+        }
+
+        ul {
+            list-style: square;
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 5px;
+        }
+
+        footer {
+            background-color: var(--cor-principal);
+            color: var(--cor-texto);
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        a {
+            color: var(--cor-texto);
+        }
+
+        a.menu-button {
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+<form action="carros.html" method="get" style="text-align:center; margin: 30px 0;">
+    <div style="display: inline-flex; align-items: center; border: 2px solid var(--cor-principal); border-radius: 30px; overflow: hidden; width: 300px; background-color: var(--cor-secundaria);">
+    <input
+      type="search"
+      name="q"
+      placeholder="O que você procura..."
+      aria-label="O que você procura"
+      style="flex: 1; padding: 10px 20px; font-size: 16px; border: none; background-color: transparent; color: var(--cor-texto); outline: none;"
+    />
+    <button
+      type="submit"
+      style="background-color: var(--cor-principal); border: none; color: var(--cor-texto); padding: 10px 20px; cursor: pointer; font-weight: bold; transition: background-color 0.3s;"
+      onmouseover="this.style.backgroundColor='#a80000';"
+      onmouseout="this.style.backgroundColor='var(--cor-principal)';"
+    >
+      Buscar
+    </button>
+    </div>
+</form>
+
+
+    <header>
+        <h1>4M Motors</h1>
+        <p>Sua nova conquista sobre rodas</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="menu-button">Início</a>  <a href="carros.html" class="menu-button">Carros</a>
+        <a href="agencias.html" class="menu-button">Agências</a>
+        <a href="fabricantes.html" class="menu-button">Fabricantes</a>
+        <a href="contato.html" class="menu-button">Contato</a>
+    </nav>
+
+    <div class="container">
+
+        <h2 class="section-title" id="carros">Carros em Destaque</h2>
+        <div class="car-list">
+            <div class="car-item">
+                <img src="https://cdn.dealeraccelerate.com/vanguard/1/27516/1358938/1920x1440/2021-ford-mustang-shelby-gt500"
+                     alt="Mustang GT">
+                <h3>Ford Mustang GT</h3>
+                <p>Ano: 2021<br>Motor: 5.0 V8<br>Potência: 450cv<br>Transmissão: Automática</p>
+            </div>
+            <div class="car-item">
+                <img src="https://imgs.search.brave.com/ANDrabiPSAF1DgOiRgwp9TXyq_t5ZNnxUrJQ_JIgTJ8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY2Fycy5jb20v/Y2xkc3RhdGljL3dw/LWNvbnRlbnQvdXBs/b2Fkcy9qZWVwLWNv/bXBhc3MtMjAyMi0w/MS1ibGFjay1leHRl/cmlvci1mcm9udC1h/bmdsZS1zdXYtc2Nh/bGVkLmpwZw"
+                     alt="Jeep Compass">
+                <h3>Jeep Compass</h3>
+                <p>Ano: 2022<br>Motor: 1.3 Turbo<br>Potência: 185cv<br>Transmissão: Automática</p>
+            </div>
+            <div class="car-item">
+                <img src="https://www.webmotors.com.br/rbx/_next/image?url=https%3A%2F%2Fimage.webmotors.com.br%2F_fotos%2Fanunciousados%2Fgigante%2F2025%2F202504%2F20250407%2Ftoyota-hilux-2-8-srx-4x4-cd-16v-diesel-4p-automatico-wmimagem11453898559.webp&w=640&q=75"
+                     alt="Hilux SRX">
+                <h3>Toyota Hilux SRX</h3>
+                <p>Ano: 2020<br>Motor: 2.8 Diesel<br>Potência: 204cv<br>Transmissão: Automática 4x4</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 class="section-title" id="agencias">Nossas Agências</h2>
+            <div class="agencia-list">
+                <div class="agencia-item">
+                    <h3>4M Motors - São Paulo</h3>
+                    <p>
+                        Endereço: Av. Paulista, 123 - São Paulo/SP<br />Telefone: (11) 99999-1234<br />Contato:
+                        <a href="mailto:sao_paulo@4mmotors.com.br">sao_paulo@4mmotors.com.br</a>
+                    </p>
+                </div>
+                <div class="agencia-item">
+                    <h3>4M Motors - Rio de Janeiro</h3>
+                    <p>
+                        Endereço: Rua Copacabana, 456 - Rio de Janeiro/RJ<br />Telefone: (21) 88888-5678<br />Contato:
+                        <a href="mailto:rio_de_janeiro@4mmotors.com.br">rio_de_janeiro@4mmotors.com.br</a>
+                    </p>
+                </div>
+                <div class="agencia-item">
+                    <h3>4M Motors - Belo Horizonte</h3>
+                    <p>
+                        Endereço: Av. Afonso Pena, 789 - Belo Horizonte/MG<br />Telefone: (31) 77777-9012<br />Contato:
+                        <a href="mailto:belo_horizonte@4mmotors.com.br">belo_horizonte@4mmotors.com.br</a>
+                    </p>
+                </div>
+                <div class="agencia-item">
+                    <h3>4M Motors - Brasília</h3>
+                    <p>
+                        Endereço: Setor Comercial Sul, 1213 - Brasília/DF<br />Telefone: (61) 55555-7890<br />Contato:
+                        <a href="mailto:brasilia@4mmotors.com.br">brasilia@4mmotors.com.br</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="fabricantes">
+            Fabricantes e Montadoras
+        </h2>
+        <div class="fabricantes-container">
+            <div class="fabricante-item">
+                <img src="https://logodownload.org/wp-content/uploads/2014/02/ford-logo-1.png" alt="Ford" />
+                <span>Ford</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/bfjk7zGW4crTLEci1t6G6NDPrUdpRLmUuBhn9r1GkCM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cG5nYWxsLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMTMvQ2hl/dnJvbGV0LUxvZ28t/UE5HLUN1dG91dC5w/bmc"
+                     alt="Chevrolet" />
+                <span>Chevrolet</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/lAtgz-pXTpV8u1xNFUDaGvvjmUlaaLymb_8juboIO0Y/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/ZG93bmxvYWQub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDE0/LzA0L3RveW90YS1s/b2dvLTAucG5n" alt="Toyota" />
+                <span>Toyota</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/wiOmhODHpqgaWpAN1pLmFTRQDN9a4AHQV2-MDJRs_3I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/ZG93bmxvYWQub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDE0/LzA5L2hvbmRhLWNh/cnJvcy1sb2dvLTEu/cG5n" alt="Honda" />
+                <span>Honda</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/n89GAjc2YeHmH4a3MdoHdN-fStDEGL9VY1w3Q29ObkE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbmdp/bWcuY29tL3VwbG9h/ZHMvamVlcC9qZWVw/X1BORzk1LnBuZw" alt="Jeep" />
+                <span>Jeep</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/1aYXUF1DYqP7hQwAsLSTzxufELSe4JdAdK8xzIFKoo8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/c3BuZy5vcmcvZG93/bmxvYWQvdm9sa3N3/YWdlbi9sb2dvLXZv/bGtzd2FnZW4tMTAy/NC5wbmc"
+                     alt="Volkswagen" />
+                <span>Volkswagen</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/hEh1sVixzPk2ITEbqJC6bcNNPTcjigEcKy9agwiYz3E/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/c3BuZy5vcmcvZG93/bmxvYWQvYm13L2xv/Z28tYm13LTQwOTYu/cG5n" alt="BMW" />
+                <span>BMW</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/-A-1hJnM71Gnt4xQnuvpfeOPvRRUr-8C3ARPH60GdwY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE4LzA0/L1N5bWJvbC1NZXJj/ZWRlcy1CZW56LTUw/MHgyODEucG5n"
+                     alt="Mercedes-Benz" />
+                <span>Mercedes-Benz</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/E9fYRH2lsPZeaBAKsrWVRfwIpGqb9xCBp1HwaCdiLNY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/ZG93bmxvYWQub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDE0/LzA1L2h5dW5kYWkt/bG9nby0wLnBuZw" alt="Hyundai" />
+                <span>Hyundai</span>
+            </div>
+            <div class="fabricante-item">
+                <img src="https://imgs.search.brave.com/9oGWSBTGUi_Iji7Z9f6F1IFZw7ZOFQxcMVx_Y-i5rKE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/c3BuZy5vcmcvZG93/bmxvYWQvcmVuYXVs/dC9sb2dvLXJlbmF1/bHQtMTAyNC5wbmc" alt="Renault" />
+                <span>Renault</span>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="contato">Fale Conosco</h2>
+        <p>
+            Entre em contato com a 4M Motors pelo e-mail:
+            <a href="mailto:contato@4mmotors.com.br">contato@4mmotors.com.br</a>
+        </p>
+        <p>
+            Ou pelo WhatsApp:
+            <a href="https://wa.me/5511912345678" target="_blank">(11) 91234-5678</a>
+        </p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 4M Motors. Todos os direitos reservados.</p>
+        <div style="margin-top: 15px; text-align: center;">
+            <img src="https://i.postimg.cc/3wN0fhkb/logo.png" 
+                 alt="Logo 4M Motors" 
+                 style="max-width: 150px; height: auto;">
+        </div>
+    </footer>

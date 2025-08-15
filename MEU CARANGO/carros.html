@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>4M Motors - Carros à Venda</title>
+    <style>
+        :root {
+            --cor-principal: #cc0000;
+            --cor-fundo: #121212;
+            --cor-texto: #ffffff;
+            --cor-secundaria: #333333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+
+        header {
+            background-color: var(--cor-principal);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: var(--cor-fundo);
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .menu-button {
+            background-color: var(--cor-principal);
+            border: none;
+            color: var(--cor-texto);
+            padding: 10px 20px;
+            margin: 0 8px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .menu-button:hover {
+            background-color: #a80000;
+            transform: scale(1.05);
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--cor-principal);
+            padding-bottom: 5px;
+        }
+
+        .car-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .car-item {
+            width: 300px;
+            background-color: var(--cor-secundaria);
+            border: 1px solid #444;
+            border-radius: 5px;
+            padding: 10px;
+        }
+
+        .car-item img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: var(--cor-principal);
+            color: var(--cor-texto);
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        a {
+            color: var(--cor-texto);
+        }
+
+        a.menu-button {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+      <form action="carros.html" method="get" style="text-align:center; margin: 30px 0;">
+    <div style="display: inline-flex; align-items: center; border: 2px solid var(--cor-principal); border-radius: 30px; overflow: hidden; width: 300px; background-color: var(--cor-secundaria);">
+    <input
+      type="search"
+      name="q"
+      placeholder="Pesquisar carros..."
+      aria-label="Pesquisar carros"
+      style="flex: 1; padding: 10px 20px; font-size: 16px; border: none; background-color: transparent; color: var(--cor-texto); outline: none;"
+    />
+    <button
+      type="submit"
+      style="background-color: var(--cor-principal); border: none; color: var(--cor-texto); padding: 10px 20px; cursor: pointer; font-weight: bold; transition: background-color 0.3s;"
+      onmouseover="this.style.backgroundColor='#a80000';"
+      onmouseout="this.style.backgroundColor='var(--cor-principal)';"
+    >
+      Buscar
+    </button>
+  </div>
+</form>
+
+    <header>
+        <h1>4M Motors</h1>
+        <p>Carros seminovos à venda - Populares e de luxo</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="menu-button">Início</a>
+        <a href="carros.html" class="menu-button">Carros</a>
+        <a href="agencias.html" class="menu-button">Agências</a>
+        <a href="fabricantes.html" class="menu-button">Fabricantes</a>
+        <a href="contato.html" class="menu-button">Contato</a>
+    </nav>
+
+    <div class="container">
+
+        <h2 class="section-title">Todos os Carros</h2>
+
+        <div class="car-list">
+
+            <div class="car-item">
+                <img src="https://imgs.search.brave.com/JjnCf-klmUbRVjbKyNtJVVUGOSlG_HFhkGn43xZtq9M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ibG9n/Z2VyLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9pbWcvYi9SMjl2/WjJ4bC9BVnZYc0Vo/Mm1wTWl2U0F4aVFH/UVZPWUJPZ3ZYMUxP/ZkVfeFQtZzU1Vmt4/SC1GM2VwMXlhQnA5/di1HakVKUURrbS1t/QXVZcXdfT2tSS015/VFBJTGVHU0ZLYXR3/dllXRWJ1QjJuUWd2/eGNRbFk0bzZ6Wk5B/ZzQ0QVVncGtEQldk/Q0JhSUhwRmpBWnB3/M3J2bFh6cE1GL3M2/MDAtcncvT25peCtQ/bHVzK01pZG5pZ2h0/KyUyODclMjkuanBn" alt="Onix">
+                <h3>Chevrolet Onix</h3>
+                <p>Ano: 2022<br>Motor: 1.0 Turbo<br>Transmissão: Automática<br>Categoria: Popular</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://imgs.search.brave.com/gs8grVFl0KKEHi35NQEiB-RKPTLuAxKCxBhWPphyFhE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YXV0b3BhcG8uY29t/LmJyL2JveC91cGxv/YWRzLzIwMjEvMTAv/MTIxNjA4MzYvMTIx/MDIwMjExNjM0MDY1/NjAwaHl1bmRhaS1o/YjIwLXNlbnNlLTIw/MjItdmlzdG8tZGUt/bGFkby1tcy1mc3pz/bnZxZ2J2LTczMng0/ODguanBn" alt="Hyundai HB20">
+                <h3>Hyundai HB20</h3>
+                <p>Ano: 2021<br>Motor: 1.6 Flex<br>Transmissão: Manual<br>Categoria: Popular</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://imgs.search.brave.com/MSbtBzIANmNIDsUYVf614E-cSspZYEIOjUO5bAkcTyk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YXV0b3NzZWdyZWRv/cy5jb20uYnIvd3At/Y29udGVudC91cGxv/YWRzLzIwMjIvMDcv/ZmlhdC1hcmdvLTEt/MC0yMDIzLmpwZw" alt="Fiat Argo">
+                <h3>Fiat Argo</h3>
+                <p>Ano: 2023<br>Motor: 1.3 Flex<br>Transmissão: Manual<br>Categoria: Popular</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://imgs.search.brave.com/hvWyiWI_wcrDNnNSDVJN_UYYRL5_8TcjeemfH6YJpMM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW90b3IxLmNvbS9p/bWFnZXMvbWdsLzlM/dkJHL3MzL3JlbmF1/bHQtc2FuZGVyby0x/LjAtemVuLTIwMjAu/anBn" alt="Sandero">
+                <h3>Renault Sandero</h3>
+                <p>Ano: 2020<br>Motor: 1.6 Flex<br>Transmissão: Manual<br>Categoria: Popular</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://production.autoforce.com/uploads/picture/image/208965837/main_webp_comprar-novo-civic-hibrido-2023-ebfc86c7-ef05-48de-89e3-1d68aa5f5402_a2f620c06d.jpg.webp" alt="Honda Civic">
+                <h3>Honda Civic</h3>
+                <p>Ano: 2024<br>Motor: 2.0 Híbrido<br>Transmissão: Automática<br>Categoria: Sedã</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://revistacarro.com.br/wp-content/uploads/2024/02/Honda2-1280x720.jpg" alt="Honda City Hatch">
+                <h3>Honda City Hatch</h3>
+                <p>Ano: 2024<br>Motor: 1.5 Flex<br>Transmissão: Automática<br>Categoria: Hatch</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://quatrorodas.abril.com.br/wp-content/uploads/2023/03/Toyota_Corolla_-Cross24_2-e1678119211251.png?crop=1&resize=1212,909" alt="Toyota Corolla Cross">
+                <h3>Toyota Corolla Cross</h3>
+                <p>Ano: 2024<br>Motor: 2.0 Flex<br>Transmissão: Automática<br>Categoria: SUV</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://s3.sa-east-1.amazonaws.com/revista.mobiauto/Toyota/Yaris/2023/XL/Toyota+Yaris+Hatch+XL+Frente.jpg" alt="Toyota Yaris Hatch">
+                <h3>Toyota Yaris Hatch</h3>
+                <p>Ano: 2024<br>Motor: 1.5 Flex<br>Transmissão: Automática<br>Categoria: Hatch</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://cdn.motor1.com/images/mgl/Oo32zl/s1/2024-ford-ranger-raptor-front-3-4.jpg" alt="Ford Ranger">
+                <h3>Ford Ranger</h3>
+                <p>Ano: 2024<br>Motor: 3.0 Diesel<br>Transmissão: Automática<br>Categoria: Picape</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://live.dealer-asset.co/images/br1093/news/WhatsApp-Image-2023-08-31-at-10.png?s=1024" alt="Ford Territory">
+                <h3>Ford Territory</h3>
+                <p>Ano: 2023<br>Motor: 1.5 Turbo<br>Transmissão: Automática<br>Categoria: SUV</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://s2-autoesporte.glbimg.com/bpjuvHhlw8C2d0-58Dfe2MHish8=/0x0:1500x928/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_cf9d035bf26b4646b105bd958f32089d/internal_photos/bs/2021/d/q/Sq28f3RG6JS9VUKEAeWQ/jeep-commander-overland-td4x4-0009.jpg" alt="Jeep Commander">
+                <h3>Jeep Commander</h3>
+                <p>Ano: 2024<br>Motor: 2.0 Diesel<br>Transmissão: Automática<br>Categoria: SUV</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://blogger.googleusercontent.com/img/a/AVvXsEgmzVov_oAInw10buuT6Stp2Mzll0n_4Q-VLC7cIydm8RGwLYgBly-fG3yAZL5q66OdklSo8TGLJimRXFnhS30rYslhlA-ECtiG7eIVM744J-tQdOMc_oG8nrpvEwJcsKeMFjAvc1KROeGgHBaI6ergxRkghDDQjFjw4nKNbOnQ6vpKS98DQiu9uGToGQ=s600" alt="Jeep Renegade">
+                <h3>Jeep Renegade</h3>
+                <p>Ano: 2023<br>Motor: 1.3 Turbo<br>Transmissão: Automática<br>Categoria: SUV</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://cdn.motor1.com/images/mgl/7ZZ8Z6/s1/volkswagen-nivus-highline-200tsi-2022.webp" alt="Volkswagen Nivus">
+                <h3>Volkswagen Nivus</h3>
+                <p>Ano: 2023<br>Motor: 1.0 Turbo<br>Transmissão: Automática<br>Categoria: SUV</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://cdn.motor1.com/images/mgl/pb0wn1/s1/volkswagen-polo-track-2023.jpg" alt="Volkswagen Polo Track">
+                <h3>Volkswagen Polo Track</h3>
+                <p>Ano: 2023<br>Motor: 1.0 Flex<br>Transmissão: Manual<br>Categoria: Hatch</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://image1.mobiauto.com.br/images/api/images/v1.0/136074956/transform/fl_progressive,f_webp,q_80" alt="Hyundai Creta">
+                <h3>Hyundai Creta</h3>
+                <p>Ano: 2023<br>Motor: 1.0 Turbo<br>Transmissão: Automática<br>Categoria: SUV</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://cdn.motor1.com/images/mgl/Mk38y6/s1/hyundai-hb20s-platinum-plus-2023.jpg" alt="Hyundai HB20S">
+                <h3>Hyundai HB20S</h3>
+                <p>Ano: 2023<br>Motor: 1.0 Turbo<br>Transmissão: Automática<br>Categoria: Sedã</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://garagem360.com.br/wp-content/uploads/2022/12/Duster.jpg" alt="Renault Duster">
+                <h3>Renault Duster</h3>
+                <p>Ano: 2023<br>Motor: 1.6 Flex<br>Transmissão: Manual<br>Categoria: SUV</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHXFgVWgrqrePwXRFy_rAs-RYsPoqTNveumw&s" alt="Renault Kwid">
+                <h3>Renault Kwid</h3>
+                <p>Ano: 2023<br>Motor: 1.0 Flex<br>Transmissão: Manual<br>Categoria: Hatch</p>
+            </div>
+
+            <div class="car-item">
+                <img src="https://media.ed.edmunds-media.com/bmw/x1/2020/oem/2020_bmw_x1_4dr-suv_xdrive28i_fq_oem_1_1600.jpg" alt="BMW X1">
+                <h3>BMW X1</h3>
+                <p>Ano: 2021<br>Motor: 2.0 Turbo<br>Transmissão: Automática<br>Categoria: Luxo</p>
+            </div>
+
+            <footer>
+                <center>
+                <p>&copy; 2025 4M Motors. Todos os direitos reservados.</p>
+                <div style="margin-top: 15px; text-align: center;">
+                    <img src="https://i.postimg.cc/3wN0fhkb/logo.png" 
+                         alt="Logo 4M Motors" 
+                         style="max-width: 150px; height: auto;">
+                </center>
+                </div>
+            </footer>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>4M Motors - Fabricantes</title>
+    <style>
+        :root {
+            --cor-principal: #cc0000;
+            --cor-fundo: #121212;
+            --cor-texto: #ffffff;
+            --cor-secundaria: #333333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+
+        header {
+            background-color: var(--cor-principal);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: var(--cor-fundo);
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .menu-button {
+            background-color: var(--cor-principal);
+            border: none;
+            color: var(--cor-texto);
+            padding: 10px 20px;
+            margin: 0 8px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .menu-button:hover {
+            background-color: #a80000;
+            transform: scale(1.05);
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--cor-principal);
+            padding-bottom: 5px;
+        }
+
+        .fabricante-info {
+            background-color: var(--cor-secundaria);
+            border: 1px solid #444;
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .fabricante-info h2 {
+            margin-top: 0;
+        }
+
+        .fabricante-info p {
+            margin-bottom: 5px; /* Reduzi o espaçamento */
+        }
+
+        .fabricante-info ul {
+            margin-bottom: 5px; /* Reduzi o espaçamento */
+            padding-left: 20px; /* Mantive o padding para a lista */
+        }
+
+        .car-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .car-item {
+            width: 300px;
+            background-color: var(--cor-secundaria);
+            border: 1px solid #444;
+            border-radius: 8px;
+            padding: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+
+        .car-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .car-item img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .car-item h4 {
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        .car-item p {
+            font-size: 0.9em;
+            color: #aaa;
+            margin-bottom: 5px; /* Reduzi o espaçamento */
+        }
+
+        footer {
+            background-color: var(--cor-principal);
+            color: var(--cor-texto);
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        a {
+            color: var(--cor-texto);
+        }
+
+        a.menu-button {
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>4M Motors</h1>
+        <p>Detalhes e carros em destaque do Fabricante</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="menu-button">Início</a>
+        <a href="carros.html" class="menu-button">Carros</a>
+        <a href="agencias.html" class="menu-button">Agências</a>
+        <a href="fabricantes.html" class="menu-button">Fabricantes</a>
+        <a href="contato.html" class="menu-button">Contato</a>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">Ford</h2>
+        <div class="fabricante-info">
+            <h3>Informações</h3>
+            <p><strong>Nome:</strong> Ford Motor Company</p>
+            <p><strong>País:</strong> Estados Unidos</p>
+            <p><strong>Endereço:</strong> Dearborn, Michigan, USA</p>
+            <p><strong>Website:</strong> <a href="https://www.ford.com/" target="_blank">www.ford.com</a></p>
+            <p><strong>Veículos:</strong> Automóveis, Caminhonetes, SUVs, Comerciais</p>
+        </div>
+
+        <section class="carros-fabricante">
+            <h3>Destaque</h3>
+            <div class="car-list">
+                <div class="car-item">
+                    <img src="https://cdn.dealeraccelerate.com/vanguard/1/27516/1358938/1920x1440/2021-ford-mustang-shelby-gt500"
+                        alt="Ford Mustang Shelby GT500">
+                    <h4>Mustang Shelby GT500</h4>
+                    <p>Esportivo de alta performance.</p>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="section-title">Audi</h2>
+        <div class="fabricante-info">
+            <h3>Informações</h3>
+            <p><strong>Nome:</strong> Audi AG</p>
+            <p><strong>País:</strong> Alemanha</p>
+            <p><strong>Endereço:</strong> Ingolstadt, Alemanha</p>
+            <p><strong>Website:</strong> <a href="https://www.audi.com/" target="_blank">www.audi.com</a></p>
+            <p><strong>Veículos:</strong> Sedans, SUVs, Esportivos, Elétricos</p>
+        </div>
+
+        <section class="carros-fabricante">
+            <h3>Destaque</h3>
+            <div class="car-list">
+                <div class="car-item">
+                    <img src="https://imgs.search.brave.com/SsNi9eRMAO99LTWZQX8eaGo8lJWzksE6BPOqWYQIqqI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYXJz/YWxlcy5weGNydXNo/Lm5ldC9jYXJzYWxl/cy9jYXJzL2RlYWxl/ci8zbWd5Znphemx5/bXF5ZWd2OTU1emlp/cDAzLmpwZz9weGNf/bWV0aG9kPUdyYXZp/dHlGaWxsJndpZHRo/PTQ4MCZoZWlnaHQ9/MzIwJndhdGVybWFy/az0yNTgyODY1Njc" alt="Audi A4">
+                    <h4>Audi A4</h4>
+                    <p>Sedan executivo elegante.</p>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="section-title">Range Rover</h2>
+        <div class="fabricante-info">
+            <h3>Informações</h3>
+            <p><strong>Nome:</strong> Land Rover (Range Rover)</p>
+            <p><strong>País:</strong> Reino Unido</p>
+            <p><strong>Endereço:</strong> Gaydon, Warwickshire, UK</p>
+            <p><strong>Website:</strong> <a href="https://www.landrover.com/" target="_blank">www.landrover.com</a></p>
+            <p><strong>Veículos:</strong> SUVs de Luxo, Off-Road</p>
+        </div>
+
+        <section class="carros-fabricante">
+            <h3>Destaque</h3>
+            <div class="car-list">
+                <div class="car-item">
+                    <img src="https://cdn.motor1.com/images/mgl/koWmOM/s3/range-rover-evoque-r-dynamic-hse-2023.jpg" alt="Range Rover Evoque">
+                    <h4>Range Rover Evoque</h4>
+                    <p>SUV compacto moderno.</p>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="section-title">BMW</h2>
+        <div class="fabricante-info">
+            <h3>Informações</h3>
+            <p><strong>Nome:</strong> BMW AG</p>
+            <p><strong>País:</strong> Alemanha</p>
+            <p><strong>Endereço:</strong> Munich, Germany</p>
+            <p><strong>Website:</strong> <a href="https://www.bmw.com/" target="_blank">www.bmw.com</a></p>
+            <p><strong>Veículos:</strong> Sedans, SUVs, Esportivos, Elétricos</p>
+        </div>
+
+        <section class="carros-fabricante">
+            <h3>Destaque</h3>
+            <div class="car-list">
+                <div class="car-item">
+                    <img src="https://imgs.search.brave.com/xfFBZBFd40AhNp1ESeqbK1lSG9IH0XLfiy47kHvVJHs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy8yMDIx/LWJtdy14MS1tbXAt/MS0xNjAxNDAwNjQ4/LnBuZz9jcm9wPTAu/OTI5eHc6MC45MjR4/aDswLjAyMDh4dyww/LjA3NjV4aCZyZXNp/emU9MTIwMDoq" alt="BMW X1">
+                    <h4>BMW X1</h4>
+                    <p>Conforto e esportividade.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 4M Motors. Todos os direitos reservados.</p>
+        <div style="margin-top: 15px; text-align: center;">
+            <img src="https://i.postimg.cc/3wN0fhkb/logo.png" 
+                 alt="Logo 4M Motors" 
+                 style="max-width: 150px; height: auto;">
+        </div>
+    </footer>
